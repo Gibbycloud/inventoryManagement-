@@ -1,0 +1,10 @@
+M1001|John M. Garrison|M|001212311234|JohnMGarrison@army.com|0111235532|123.50
+M1002|Syman Gonthier|F|010425768532|sgonthier0@epa.gov|0103663836|200.00
+M1003|Kylie De Goey|M|921112202333|kde0@icio.us|0135498831|123.50
+M1004|Larine Stollhofer|F|891104107921|lstollhofer7@giz.com|0123456789|222.00
+M1005|Tallie Lacky|F|951214880334|tlacky@virginia.com|0183825094|1000.00
+M1006|William Massy|M|900401920190|wmassyv@virginia.edu|0192234556|750.00
+M1007|Carly Beek|F|990909157748|cbeek13@cornell.edu|0172348942|460.50
+M1008|Dosi Doley|F|830123903312|ddoley19@columbia.edu|0014325689|890.00
+M1009|Maegan Lofting|F|909112348390|mlofting@craigslist.org|0152239458|230.00
+m1010|Dion Proschke|M|891011105678|dproschke1o@dyndns.org|0142367789|100.00

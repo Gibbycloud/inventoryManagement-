@@ -1,0 +1,11 @@
+AMD362|Amad|amad@gmail.com|staff|30|Jalan_Amad|80200|8|10.000000
+AMD363|Ali|ali@gmail.com|staff|23|Jalan_TT|71500|10|15.000000
+AMD364|Abu|abu@gmail.com|staff|26|Jalan_AA|53000|8|10.000000
+AMD365|Lee|lee@gmail.com|staff|24|Jalan_Lee|43500|12|20.000000
+AMD366|Meowade|meo@gmail.com|staff|30|Jalan_Meo|93000|8|10.000000
+AMD367|Shawn|shawn@gmail.com|staff|25|Jalan_SS|71450|10|15.000000
+AMD368|Kong|kong@gmail.com|staff|24|Jalan_KK|53500|12|20.000000
+AMD369|Daijin|daijin@gmail.com	Leader|27|Jalan_DD|71550|10|30.000000
+AMD370|Sou|sou@gmail.com|staff|23|Jalan_Sou|63450|10|15.000000
+AMD371|klee|klee@gmail.com|Manager|28|Jalan_King|75000|8|50.000000
+AMD372|Camon|camon@gmail.com|staff|22|Jalan_Sou|63450|10|15.000000
